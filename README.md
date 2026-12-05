@@ -80,4 +80,5 @@ You can report a bug or request a feature by [opening an issue](https://github.c
     for more details.
 
     You should have received a copy of the GNU General Public License along
-    with Smart Flasher. If not, see <http://www.gnu.org/licenses/>.
+    with Smart Flasher. If not, see
+ <http://www.gnu.org/licenses/>.
